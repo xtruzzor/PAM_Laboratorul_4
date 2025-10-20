@@ -1,0 +1,18 @@
+{
+  "continueWatching": [
+    {
+      "nameProduct": "UI/UX Design Essentials",
+      "authorProduct": "Tech Innovations University",
+      "imageURL": "resources/productIcons/1_product.png",
+      "progressProduct": 0.79,
+      "ratingProduct": 4.9
+    },
+    {
+      "nameProduct": "Graphic Design Fundamentals",
+      "authorProduct": "Creative Arts Institute",
+      "imageURL": "resources/productIcons/2_product.png",
+      "progressProduct": 0.35,
+      "ratingProduct": 4.7
+    }
+  ]
+}

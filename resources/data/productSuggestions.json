@@ -1,0 +1,59 @@
+{
+  "suggestions": [
+    {
+      "nameProduct": "Typography and Layout Design",
+      "authorProduct": "Visual Communication College",
+      "ratingProduct": 4.7,
+      "imageURL": "resources/productIcons/3_product.png",
+      "priceProduct": 35,
+      "studentsEnrolled": 3400,
+      "description": "Visual Communication College's Typography and Layout Design course explores the art and science of typography and layout composition. Learn how to effectively use typefaces, hierarchy, alignment, and grid systems to create visually compelling designs. Gain hands-on experience in editorial design, branding, and digital layouts.",
+      "lectures": 50,
+      "learningTime": 4,
+      "typeCertification": "Online Certificate",
+      "skills": [
+        "Typography",
+        "Layout composition",
+        "Branding",
+        "Visual communication",
+        "Editorial design"
+      ]
+    },
+    {
+      "nameProduct": "Branding and Identity Design",
+      "authorProduct": "Innovation and Design School",
+      "ratingProduct": 4.4,
+      "imageURL": "resources/productIcons/4_product.png",
+      "priceProduct": 49.99,
+      "studentsEnrolled": 980,
+      "description": "Develop strong brand identities by understanding logo creation, color psychology, and visual storytelling.",
+      "lectures": 36,
+      "learningTime": 10.0,
+      "typeCertification": "Certificate of Achievement",
+      "skills": [
+        "Logo Design",
+        "Brand Strategy",
+        "Color Psychology",
+        "Creative Direction"
+      ]
+    },
+    {
+      "nameProduct": "Web Design Fundamentals",
+      "authorProduct": "Web Development University",
+      "ratingProduct": 4.9,
+      "imageURL": "resources/productIcons/5_product.png",
+      "priceProduct": 59.99,
+      "studentsEnrolled": 2100,
+      "description": "Master the essentials of web design, including responsive layouts, accessibility, and user experience principles.",
+      "lectures": 48,
+      "learningTime": 15.0,
+      "typeCertification": "Professional Certificate",
+      "skills": [
+        "HTML & CSS",
+        "Responsive Design",
+        "UX/UI Basics",
+        "Accessibility Standards"
+      ]
+    }
+  ]
+}

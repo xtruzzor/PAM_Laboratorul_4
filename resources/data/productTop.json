@@ -1,0 +1,58 @@
+{
+  "topCourses": [
+    {
+      "nameProduct": "Animation and Motion Graphics",
+      "authorProduct": "Animation Institute of Digital Arts",
+      "ratingProduct": 4.7,
+      "imageURL": "resources/productIcons/6_product.png",
+      "priceProduct": 64.99,
+      "studentsEnrolled": 1340,
+      "description": "Explore animation principles and motion graphics to create dynamic and engaging video content.",
+      "lectures": 50,
+      "learningTime": 14.0,
+      "typeCertification": "Certificate of Excellence",
+      "skills": [
+        "2D Animation",
+        "After Effects",
+        "Storyboarding",
+        "Motion Design"
+      ]
+    },
+    {
+      "nameProduct": "Game Design and Development",
+      "authorProduct": "Game Development Academy",
+      "ratingProduct": 4.4,
+      "imageURL": "resources/productIcons/7_product.png",
+      "priceProduct": 79.99,
+      "studentsEnrolled": 1870,
+      "description": "Learn how to design, prototype, and develop engaging games using modern engines and tools.",
+      "lectures": 60,
+      "learningTime": 18.0,
+      "typeCertification": "Diploma in Game Design",
+      "skills": [
+        "Level Design",
+        "Game Mechanics",
+        "Unity Basics",
+        "Prototyping"
+      ]
+    },
+    {
+      "nameProduct": "Product Design and Innovation",
+      "authorProduct": "Product Design Institute",
+      "ratingProduct": 4.9,
+      "imageURL": "resources/productIcons/8_product.png",
+      "priceProduct": 69.99,
+      "studentsEnrolled": 2030,
+      "description": "Understand how to innovate and design user-centered products that solve real-world problems.",
+      "lectures": 55,
+      "learningTime": 16.5,
+      "typeCertification": "Professional Certificate",
+      "skills": [
+        "User Research",
+        "Prototyping",
+        "Design Thinking",
+        "Product Strategy"
+      ]
+    }
+  ]
+}
