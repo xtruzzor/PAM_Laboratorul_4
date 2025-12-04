@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get_navigation/src/root/get_material_app.dart';
-import 'package:lab2/pages/main_page.dart';
+
+import 'package:lab2/presentation/pages/main_page.dart';
 
 void main() {
   runApp(const MainApp());
